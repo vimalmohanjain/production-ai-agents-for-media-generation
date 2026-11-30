@@ -7,13 +7,6 @@ from diffusers import SanaPipeline
 from PIL import Image
 import secrets
 
-COURSE_CODE = (
-    Path(__file__).parent
-    / "production-ai-agents-for-media-generation"
-    / "01-consistent-media-generation-on-serverless-gpus"
-    / "code"
-)
-sys.path.insert(0, str(COURSE_CODE))
 
 from common import asset_record, metrics, output_dir, write_json
 from models import SANA
@@ -105,7 +98,7 @@ def main() -> None:
     hashes = [asset_record(path)["sha256"] for path in paths]
 
     m = metrics(
-        {"model": generator.MODEL_ID, "prompt": prompt, "seed": 7, "params": SANA.params},
+        {"model": generator.MODEL_ID, "prompt": prompt, "params": SANA.params},
         mode="endpoint",
     )
     m["env"]["gpu"] = ENDPOINT_GPU
