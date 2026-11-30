@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": null,
+  "ready_wait_s": null,
+  "load_s": null,
+  "latency_s": [
+    327.978,
+    314.19,
+    253.204,
+    246.041,
+    244.106,
+    239.324,
+    225.732,
+    221.969,
+    231.367,
+    214.986
+  ],
+  "billable_s": null,
+  "billing_basis": "unavailable",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "prompt": "A storybook illustration of a brass telescope glowing on snow under a starry night sky, a small decorated tree and wrapped presents, warm colors, no people, no text",
+    "params": {
+      "width": 512,
+      "height": 512,
+      "num_inference_steps": 20,
+      "guidance_scale": 4.5,
+      "negative_prompt": ""
+    }
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null,
+    "gpu": "Apple Silicon"
+  },
+  "assets": [
+    {
+      "file": "asset-000.png",
+      "bytes": 1850650,
+      "sha256": "89dca91520350bfc700740f29eb54be821df9ddf30db0826ed020d6351767073"
+    },
+    {
+      "file": "asset-001.png",
+      "bytes": 1892714,
+      "sha256": "195ed33619e98168f93d1aa06b0ef2f356072ff43bf4e9a9e2ab2c74d24ca63d"
+    },
+    {
+      "file": "asset-002.png",
+      "bytes": 1956833,
+      "sha256": "0bfface0c69b42e53bf1f4509b44e96a731b9cb8eddfb0a2c2c6a2045039b7d1"
+    },
+    {
+      "file": "asset-003.png",
+      "bytes": 1910267,
+      "sha256": "6b09c10335315fbc8b25bab3ca56f0ef11711fd0ec993d7b7f9593993c72e69c"
+    },
+    {
+      "file": "asset-004.png",
+      "bytes": 1924709,
+      "sha256": "b20796fa6d72aa873ba0286725f6757c24a8e4127b5a3d20f81a859a2d8104b5"
+    },
+    {
+      "file": "asset-005.png",
+      "bytes": 1982239,
+      "sha256": "a5d3b228e58dd4514578d5fc8300a2140729930ac65607775fa6832df5a81eaa"
+    },
+    {
+      "file": "asset-006.png",
+      "bytes": 1942392,
+      "sha256": "3af9d6f55b78f602bf8204524160ac423dfbea31ee9cc8067ca8c30afd4a20c0"
+    },
+    {
+      "file": "asset-007.png",
+      "bytes": 2108945,
+      "sha256": "8b00a26835d1259f192af8ff70452090d0b589d8109c8f3336a4632445d29dda"
+    },
+    {
+      "file": "asset-008.png",
+      "bytes": 1838072,
+      "sha256": "0c0146adbc449e21a32b971ac655d44c64d11049fbf5afb5895f120debff9e1a"
+    },
+    {
+      "file": "asset-009.png",
+      "bytes": 1929596,
+      "sha256": "58c2da1957bbcec0cc288055b5580d3987a055c8c58d009ca96214d050468de4"
+    }
+  ],
+  "status": "completed"
+}
