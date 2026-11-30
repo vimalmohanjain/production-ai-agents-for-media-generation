@@ -135,7 +135,7 @@ def output_dir(path):
     p = (
         Path(path)
         if path
-        else Path("runs") / MODULE / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+        else Path("runs") / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
     )
     p.mkdir(parents=True, exist_ok=False)
     return p

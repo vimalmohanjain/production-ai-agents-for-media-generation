@@ -87,6 +87,8 @@ def main() -> None:
 
     folder = output_dir(None)
     paths, latencies = [], []
+    print("printing folder name")
+    print(folder)
     for index in range(10):
         start = time.perf_counter()
         # image = generator.generate_image(prompt, seed=secrets.randbelow(2**32))
